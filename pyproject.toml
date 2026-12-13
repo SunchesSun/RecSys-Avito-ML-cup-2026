@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "competition-baselines"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "catboost==1.2.10",
+    "torch==2.10.0",
+    "click==8.1.8",
+    "numpy==1.26.4",
+    "polars==1.14.0",
+    "loguru==0.7.3",
+    "pytorch-lightning==2.6.6",
+    "pyarrow==22.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["baselines*", "data_loading*", "evaluation*", "models*", "tools*", "training*"]

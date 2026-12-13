@@ -1,0 +1,76 @@
+# Python environments, bytecode, builds and tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+build/
+dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+/temp.py
+/tmp/
+
+# Local working notes
+/docs/
+/reports/
+/notebooks/
+/benchmarks/
+/uv.lock
+
+# Local test suite
+/tests/
+
+# Local credentials and environment variables
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# Competition data, predictions, embeddings and model weights
+/data/
+/competition/
+*.parquet
+*.memmap
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.cbm
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Runtime artifacts and duplicated source snapshots stay local.
+/runs/
+/catboost_info/
+/lightning_logs/
+/wandb/
+/mlruns/
+/mlartifacts/
+events.out.tfevents.*
